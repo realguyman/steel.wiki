@@ -1,4 +1,4 @@
-A Minecraft mod for Fabric that brings steel. Create tougher, more durable equipment.
+A mod for [Minecraft](https://minecraft.net/) developed using [Fabric](https://fabricmc.net/) that introduces steel. Create tougher, more durable equipment.
 
 ## Features
 
@@ -13,4 +13,8 @@ A Minecraft mod for Fabric that brings steel. Create tougher, more durable equip
 
 ## Compatibility
 
-There are no known conflicts with other mods and it's *unlikely* there will be any. If there are any incompatibilities don't hesitate to [open a GitHub issue](https://github.com/realguyman/steel/issues/new/choose) (preferred), or [email me](mailto:realguyman@protonmail.com).
+There are no known conflicts with other mods and it's *unlikely* there will be any. If there are any incompatibilities don't hesitate to [report it](#reporting-bugs).
+
+## Reporting Bugs
+
+[Open a GitHub issue](https://github.com/realguyman/steel/issues/new/choose) (preferred) or [email me](mailto:realguyman@protonmail.com).
