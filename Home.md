@@ -2,9 +2,11 @@ A mod for [Minecraft](https://minecraft.net/) developed using [Fabric](https://f
 
 ## Features
 
-* Adds steel nugget, ingot, block, tools, sword, and armor.
-* Trades are available from armorers, toolsmiths, and weaponsmiths.
-* Find steel loot in treasure chests.
+* Added steel nugget, ingot, block, sword, tools, and armor.
+* Randomly enchanted steel swords, tools, and armor can be found in end city treasure chests.
+* There's a rare chance you'll find non-enchanted steel tools, swords, and armor in treasure chests around your world.
+* Steel nuggets and ingots can be sold to apprentice and journeyman armorers, toolsmiths, and weaponsmiths.
+* Journeyman armorers, toolsmiths, and weaponsmiths can sell you enchanted steel tools and swords, and non-enchanted steel armor.
 
 ### Integrations
 
