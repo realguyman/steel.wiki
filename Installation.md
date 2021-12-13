@@ -1,5 +1,7 @@
 Drop the appropriate `steel-*.jar` file into your mods folder.
 
+**NOTE:** It is safe to add Steel to your existing world!
+
 ### Requirements
 
 * Java >= 8
