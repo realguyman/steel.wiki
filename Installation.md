@@ -24,7 +24,7 @@ The artifacts (`steel-*.jar` files) for Steel are officially available via [GitH
 * Fabric Loader 0.11.7 or newer
 * Fabric API
 
-## 1.16.5 & 1.15.2
+## 1.15.2 & 1.16.5
 
 ### Requirements
 
