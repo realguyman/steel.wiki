@@ -1,6 +1,4 @@
-Drop the appropriate `steel-*.jar` file into your mods folder.
-
-**NOTE:** It is safe to add Steel to your existing world!
+Drop the appropriate `steel-*.jar` file into your mods folder. It should be safe to add Steel to your existing Minecraft worlds, but always make a backup.
 
 ## Downloads
 
