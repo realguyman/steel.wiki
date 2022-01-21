@@ -29,6 +29,6 @@ The artifacts (`steel-*.jar` files) for Steel are officially available via [GitH
 ### Requirements
 
 * Java 8
-* Minecraft 1.16.5
+* Minecraft 1.15.2 or 1.16.5
 * Fabric Loader 0.11.7 or newer
-* Fabric AP
+* Fabric API
